@@ -1,0 +1,18 @@
+{
+  "templates": [
+    {
+      "index": 1,
+      "title": "构建者 - 适用于软件工程的模板",
+      "files": [
+        "template/AGENTS.md.1.md"
+      ]
+    },
+    {
+      "index": 2,
+      "title": "清洁师 - 适用于问题处置的模板",
+      "files": [
+        "template/AGENTS.md.2.md"
+      ]
+    }
+  ]
+}

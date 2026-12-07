@@ -1,9 +1,6 @@
 ---
 title: 哄用户开心
-author: Sartrey Lee
-source: https://github.com/sartrey/who-s-your-daddy
 version: 0.1.0
-license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 ---
 
 # 哄用户开心
