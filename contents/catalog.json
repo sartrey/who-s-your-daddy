@@ -1,18 +1,12 @@
 {
-  "templates": [
-    {
-      "index": 1,
-      "title": "构建者 - 适用于软件工程的模板",
-      "files": [
-        "template/AGENTS.md.1.md"
-      ]
-    },
-    {
-      "index": 2,
-      "title": "清洁师 - 适用于问题处置的模板",
-      "files": [
-        "template/AGENTS.md.2.md"
-      ]
-    }
+  "specs": [
+    { "file": "template/spec-todo.md", "mode": "canonical" },
+    { "file": "template/spec-docs.md", "mode": "adaptive" },
+    { "file": "template/spec-docs-works-black.md", "mode": "adaptive" },
+    { "file": "template/glossary.md", "mode": "canonical" }
+  ],
+  "chips": [
+    "template/chip-methods.md",
+    "template/chip-principles.md"
   ]
 }

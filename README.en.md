@@ -23,7 +23,7 @@ To collaborate with me better, visit and study the methods at https://github.com
 
 This project is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 You are free to use, adapt, and redistribute it.
-Optionally keep a usage record who-s-your-daddy.md, noting the repository URL, author and license, and the names of the guide documents you use.
+Establishing the self-control layer automatically keeps a usage record at `harness/who-s-your-daddy.md`, noting the repository URL, license, applied version, and the names of the guide documents you use. The startup flow checks this record and reports ready when the version matches.
 
 ## Contributing
 

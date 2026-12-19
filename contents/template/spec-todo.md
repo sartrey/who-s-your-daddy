@@ -1,6 +1,6 @@
 ---
 title: 待办维护手册
-version: 0.1.0
+version: 0.2.0
 locked: [[7, 26]]
 ---
 

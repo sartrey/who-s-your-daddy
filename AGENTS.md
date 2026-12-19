@@ -41,7 +41,7 @@ who-s-your-daddy/
 ├── LICENSE               # CC BY 4.0
 ├── contents/
 │   ├── index.md          # 唯一分发入口，登记能力文档
-│   ├── catalog.json      # 模板清单：AGENTS.md 模板分包选项
+│   ├── catalog.json      # 模板清单：规范应用模式与 chip 组装表
 │   ├── workflow/         # 能力文档与设计依据
 │   │   └── …             # 能力文档，登记见 index.md
 │   └── template/         # 模板目录：常见工作流程的协议
