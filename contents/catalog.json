@@ -2,7 +2,7 @@
   "specs": [
     { "file": "template/spec-todo.md", "mode": "canonical" },
     { "file": "template/spec-docs.md", "mode": "adaptive" },
-    { "file": "template/spec-docs-works-black.md", "mode": "adaptive" },
+    { "file": "template/spec-docs-works-banned.md", "mode": "adaptive" },
     { "file": "template/glossary.md", "mode": "canonical" }
   ],
   "chips": [

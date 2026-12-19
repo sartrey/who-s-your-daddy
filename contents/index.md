@@ -1,6 +1,6 @@
 ---
 title: who-s-your-daddy 指引
-version: 0.2.0
+version: 0.3.0
 locked: [[7, 31]]
 ---
 
@@ -53,7 +53,7 @@ contents/
     ├── spec-todo.md     # 待办维护：台账组织、记录与清理规则
     ├── auto-loop.md     # 自主工作循环：Agent 单步推进的工作循环
     ├── spec-docs.md     # 文档规范：元数据、文法与词法约束
-    ├── spec-docs-works-black.md # 词汇禁用表：禁用词汇与替代写法登记
+    ├── spec-docs-works-banned.md # 词汇禁用表：禁用词汇与替代写法登记
     ├── glossary.md      # 术语表：项目术语定名与含义登记
     ├── chip-methods.md  # 工作方法 chip：AGENTS.md 工作方法栏目选用
     ├── chip-principles.md # 工作原则 chip：AGENTS.md 工作原则栏目选用
